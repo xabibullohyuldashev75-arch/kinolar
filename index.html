@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KINOLAR</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="nav">
+  <a class="logo" href="#" data-v="home">KINOLAR 🎬</a>
+  <button id="burger" class="icon" aria-label="Menu">☰</button>
+  <div class="links" id="links">
+    <button data-v="home" data-i="home"></button>
+    <button data-v="all" data-i="all"></button>
+    <button data-v="genres" data-i="genres"></button>
+    <button data-v="popular" data-i="popular"></button>
+    <button data-v="new" data-i="new"></button>
+    <button data-v="fav" data-i="fav"></button>
+    <button id="goSearch" data-i="search"></button>
+  </div>
+  <div class="tools">
+    <select id="lang" aria-label="Language"><option value="uz">O‘zbekcha</option><option value="en">English</option><option value="ru">Русский</option></select>
+    <button id="theme" class="icon" aria-label="Theme">🌙</button>
+    <button id="reg" class="cta" data-i="register"></button>
+  </div>
+</nav>
+
+<header class="hero" id="hero">
+  <div><h1 data-i="heroT"></h1><p data-i="heroP"></p><button class="cta" id="heroBtn" data-i="all"></button></div>
+</header>
+
+<section class="bar">
+  <input id="q" type="search" data-p="ph" autocomplete="off">
+  <select id="fg"></select>
+  <select id="fy"></select>
+  <select id="fs"></select>
+</section>
+
+<main>
+  <h2 id="title"></h2>
+  <p id="count" class="muted"></p>
+  <div id="grid" class="grid"></div>
+  <p id="empty" class="muted" hidden data-i="empty"></p>
+</main>
+
+<dialog id="modal"><div id="mbody"></div></dialog>
+
+<dialog id="authd">
+  <form id="form" novalidate>
+    <h3 data-i="register"></h3>
+    <label><span data-i="name"></span><input id="rn" autocomplete="name"></label><small id="en1" class="err"></small>
+    <label><span>Email</span><input id="re" type="email" autocomplete="email"></label><small id="en2" class="err"></small>
+    <label><span data-i="pass"></span><input id="rp" type="password" autocomplete="new-password"></label><small id="en3" class="err"></small>
+    <div class="row"><button type="button" id="cancel" data-i="cancel"></button><button class="cta" data-i="register"></button></div>
+  </form>
+</dialog>
+
+<div id="toast" role="status"></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
